@@ -1,101 +1,68 @@
-# Language SelectionGUI Wiki
+Welcome to Language Suggestion
+Language Suggestion is a beginner-friendly Java application designed to help users choose the right programming language for their project. Whether you're building a website, a mobile app, a game, or diving into data analysis, this tool offers tailored suggestions and starter templates to get you going fast.
 
-## 🧠 Overview
-Language Suggestion is a beginner-friendly Java application designed to help users select the right programming language for their project type. It provides starter templates with explanations, color-coded output, and a GUI to make learning easy and intuitive.
+What It Does
+Guides users to the most suitable programming language based on project type
 
-## ✨ Features
-- **Project type suggestions:**
-  - Web → JavaScript
-  - Mobile → Java
-  - Game → C#
-  - Data Analysis → Python
-- **In-depth starter templates:**
-  - Core language concepts explained
-  - Real-world examples
-  - Quick cheat sheet notes for reference
-- **Color-coded template output:**
-  - Web → Dark Gray
-  - Mobile → Yellow
-  - Game → Red
-  - Data → Green
-- **GUI application:** Easy-to-use interface with buttons for each project type and optional “Copy to Clipboard” feature.
+Offers starter templates with comments and real-world examples
 
-## ⚙️ Installation
+Provides color-coded terminal output for clarity and ease of use
 
-### Requirements
-- Java JDK installed
-- Terminal on macOS, Linux, or Windows (for compilation)
-- Optional: macOS `.command` script for double-click launching
+Supports multiple selections in a single session
 
-### Steps
-1. Clone the repository:
+Includes a macOS launcher for quick access
 
-   ```bash
-   git clone https://github.com/Jamacbeth/Language_SelectionGUI.App.git
-   cd Language_SelectionGUI.App
-Compile the Java program:
+How It Works
+When you launch the program, you'll be prompted to select a project type:
 
-bash
-javac LanguageSuggestionGUI.java
-Run the program:
+Web → JavaScript
 
-bash
-java LanguageSuggestionGUI
-(macOS only) Optional: run via .command file for double-click launching.
+Mobile → Java
 
-📁 Templates
-All templates are located in the templates/ folder:
+Game → C#
 
-Template	Description
-JavaMobile.txt	Java mobile starter template
-JavaScriptWeb.txt	JavaScript web starter template
-CSharpGame.txt	C# game starter template
-PythonData.txt	Python data analysis template
-Template features:
+Data Analysis → Python
 
-Comments explaining syntax and key concepts
+Once selected, the program displays a recommended language and offers a starter template. These templates are stored in the templates folder and include helpful comments to guide beginners through basic syntax and structure.
 
-Practical examples
+Templates Overview
+Each template is designed to be beginner-friendly and includes:
 
-Quick cheat sheet notes for easy reference
+A basic project structure
 
-🛠️ How It Works
-User selects a project type (web, mobile, game, data) in the GUI.
+Inline comments explaining key concepts
 
-Program determines the suggested language.
+Real-world examples to illustrate usage
 
-Program loads the corresponding template from templates/.
+Templates available:
 
-Output includes color-coded text and starter template with explanations.
+JavaMobile.txt – Mobile app development
 
-User can repeat the selection multiple times.
+JavaScriptWeb.txt – Web development
 
-Optional: copy the template to the clipboard for quick use.
+CSharpGame.txt – Game development
 
-📸 Demo Screenshots
-Web
+PythonData.txt – Data analysis
 
-Mobile
+Using the Program
+To run Language Suggestion:
 
-Game
+Make sure Java JDK is installed
 
-Data
+Compile the program with javac LanguageSuggestion.java
 
-Clipboard Feature
+Run it using java LanguageSuggestion
 
-🚀 Future Enhancements
-Interactive “write and check” exercises for beginners
+macOS users can double-click the .command file to launch the program without using the terminal.
 
-Additional languages and frameworks
+What's Next
+Planned enhancements include:
 
-GUI improvements with better readability
+Interactive exercises for beginners
 
-🧩 Troubleshooting
-Template not found: Ensure the templates/ folder is in the same directory as LanguageSuggestionGUI.java or .jar.
+Expanded template library with more languages and frameworks
 
-Program doesn’t run on double-click (macOS): Use the .command script or run via terminal.
+A graphical user interface (GUI) for improved usability
 
-Terminal output colors missing: Ensure your terminal supports ANSI color codes.
-
-📄 License
-This project is licensed under the MIT License. See the LICENSE file for details.
+License
+Language Suggestion is released under the MIT License. You’re free to use, modify, and distribute it as you like.
